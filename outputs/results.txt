@@ -1,0 +1,45 @@
+PANDAS OVERVIEW
+<class 'pandas.DataFrame'>
+RangeIndex: 5110 entries, 0 to 5109
+Data columns (total 12 columns):
+ #   Column             Non-Null Count  Dtype  
+---  ------             --------------  -----  
+ 0   id                 5110 non-null   int64  
+ 1   gender             5110 non-null   str    
+ 2   age                5110 non-null   float64
+ 3   hypertension       5110 non-null   int64  
+ 4   heart_disease      5110 non-null   int64  
+ 5   ever_married       5110 non-null   str    
+ 6   work_type          5110 non-null   str    
+ 7   Residence_type     5110 non-null   str    
+ 8   avg_glucose_level  5110 non-null   float64
+ 9   bmi                4909 non-null   float64
+ 10  smoking_status     5110 non-null   str    
+ 11  stroke             5110 non-null   int64  
+dtypes: float64(3), int64(4), str(5)
+memory usage: 479.2 KB
+
+glucose_to_bmi_ratio corr with stroke: 0.0768
+
+NUMPY TASKS
+array shape: (5109, 3), dtype: float64
+mean: [ 43.2299863  106.1403993   28.86330006]
+median: [45.   91.88 28.1 ]
+std: [22.61136209 45.28057156  7.69903143]
+minmax_mean: [0.52673323 0.2355295  0.21263803]
+minmax_std: [0.2760176  0.20903228 0.08819051]
+zscore_mean: [ 7.23198713e-17 -1.61328944e-16 -2.16959614e-16]
+zscore_std: [1. 1. 1.]
+cosine similarity (row 0 vs 1): 0.9998
+
+MATH TASKS
+matrix shape: (5109, 3), rank: 3
+linear regression weights: [-0.08392297  0.00215835  0.00037078]
+linear regression mse: 0.043308
+base/conditional probs: p_stroke=0.048738, p_hyper=0.097475, p_heart=0.054022, p_stroke_given_hyper=0.132530, p_stroke_given_heart=0.170290
+mse gradient: [3.84978906e-16 1.82978184e-15 2.81292437e-16]
+variance_glucose: 2050.330161
+cov_glucose_age: 244.008127
+bayes: p_diabetic=0.084948, p_diabetic_given_stroke=0.224900, p_stroke_given_diabetic=0.129032
+ridge coef: [0.00211442 0.00039775], intercept: -0.084775, mse: 0.044213
+lasso coef: [0.00209615 0.00039501], intercept: -0.083698, mse: 0.044215
